@@ -1,0 +1,132 @@
+{
+ "reviews": [
+  {
+   "name": "Arlete Pires",
+   "text": "Eu não tinha entendimento e ainda tinha muito medo sobre declarar imposto. Conversando com eles, me esclareceram muitas coisas, tiraram minhas dúvidas e medos. Essa é a melhor equipe, eu indico a todos."
+  },
+  {
+   "name": "Simone Christina Ono",
+   "text": "Bom trabalhar com profissionais que abraçam nossas causas com total empenho e empatia. Sempre fui muito bem atendida. O local é agradável e acolhedor. Vocês são pessoas incríveis. Recomendo."
+  },
+  {
+   "name": "Diego Andrade",
+   "text": "Melhor atendimento, tirou todas as minhas dúvidas e passou total segurança. Recomendo o serviço deles."
+  },
+  {
+   "name": "Matheus Lopes",
+   "text": "Excelentes profissionais, atendimento rápido, humanizado. Me ajudaram em todas as etapas, não só sobre minhas demandas mas dos meus pais também. Gratidão."
+  },
+  {
+   "name": "Tatiane Andreotti",
+   "text": "Serviço impecável! Fui muito bem atendida desde o primeiro contato até a finalização. Com certeza voltarei a utilizar os serviços da empresa."
+  },
+  {
+   "name": "Adriana Sousa",
+   "text": "Pessoas maravilhosas, super profissionais, atendimento excelente."
+  }
+ ],
+ "cases": [
+  {
+   "label": "Varejista, Jundiaí/SP · 8 anos de mercado",
+   "quote": "\"Operava no Lucro Presumido sem perceber que pagava mais imposto do que precisava. Ninguém tinha apontado isso em anos.\"",
+   "result": "Após diagnóstico: reenquadramento tributário e eliminação de passivos ocultos.",
+   "num": "+ R$ 120 mil",
+   "desc": "recuperados em créditos tributários a partir do reenquadramento"
+  },
+  {
+   "label": "Prestadora de Serviços B2B, São Paulo/SP",
+   "quote": "\"Tinham passivo trabalhista crescendo há anos. A empresa nem sabia o tamanho real do problema.\"",
+   "result": "Após reorganização: reestruturação da folha e implementação de rotinas trabalhistas corretas.",
+   "num": "R$ 0",
+   "desc": "em multas trabalhistas nos 18 meses seguintes"
+  },
+  {
+   "label": "Indústria Química, São Paulo/SP",
+   "quote": "\"Crescia rápido e não tinha nenhuma estrutura fiscal adequada. Era só questão de tempo.\"",
+   "result": "Após blindagem: planejamento tributário e proteção do patrimônio dos sócios.",
+   "num": "100%",
+   "desc": "de conformidade desde o primeiro mês. Nenhuma autuação."
+  }
+ ],
+ "services": [
+  {
+   "num": "01",
+   "title": "Recuperação de Imposto",
+   "text": "Mapeamento e recuperação de créditos tributários pagos a maior, com foco em eficiência fiscal e melhoria do resultado da empresa."
+  },
+  {
+   "num": "02",
+   "title": "Contabilidade Essencial",
+   "text": "Escrituração e relatórios consistentes que refletem a realidade do negócio e sustentam decisões com base em dados reais e confiáveis."
+  },
+  {
+   "num": "03",
+   "title": "Gestão Trabalhista Estratégica",
+   "text": "Estruturação de folha, jornadas e rotinas trabalhistas para reduzir passivos, prevenir riscos e garantir conformidade legal contínua."
+  },
+  {
+   "num": "04",
+   "title": "Controle Financeiro (BPO)",
+   "text": "Organização financeira para transformar dados em informação estratégica, apoiando decisões com clareza e previsibilidade operacional."
+  },
+  {
+   "num": "05",
+   "title": "Blindagem Patrimonial",
+   "text": "Estruturação contábil e societária voltada à proteção do patrimônio e à mitigação de riscos fiscais e jurídicos para a empresa."
+  },
+  {
+   "num": "06",
+   "title": "Planejamento Tributário",
+   "text": "Análise do regime tributário e da estrutura da empresa para reduzir a carga de impostos de forma legal, segura e com economia real."
+  },
+  {
+   "num": "07",
+   "title": "Abertura de Empresa",
+   "text": "Constituição empresarial com enquadramento adequado, regime tributário correto e base sólida para crescimento sustentável do negócio."
+  },
+  {
+   "num": "08",
+   "title": "Cálculo Trabalhista",
+   "text": "Elaboração e revisão de cálculos trabalhistas com precisão técnica para embasar acordos, defesas e decisões com segurança jurídica."
+  },
+  {
+   "num": "09",
+   "title": "Perícia Contábil",
+   "text": "Análises técnicas e laudos contábeis para suporte em disputas, auditorias e esclarecimento de inconsistências nos registros contábeis."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Tenho medo do que pode ser encontrado na minha contabilidade atual. O que acontece no diagnóstico?",
+   "a": "O diagnóstico é sigiloso e sem compromisso. Mapeamos sua situação com honestidade e te entregamos um panorama claro, mesmo que não seja o que você quer ouvir. Especialmente se não for."
+  },
+  {
+   "q": "Posso trocar de contador sem interromper minhas obrigações fiscais?",
+   "a": "Sim. Gerenciamos toda a transição. Você não fica descoberto em nenhum momento e o processo é transparente do início ao fim."
+  },
+  {
+   "q": "Trabalho no Lucro Real ou Presumido. Vocês atendem empresas fora do Simples?",
+   "a": "Sim, e especialmente nesses regimes, onde o risco fiscal é mais alto e onde há maior margem para planejamento tributário efetivo."
+  },
+  {
+   "q": "Minha empresa é digital e opera em todo o Brasil. Consigo atendimento?",
+   "a": "Atendemos 100% digital, com estrutura e proximidade independente do estado."
+  },
+  {
+   "q": "Quando é a hora certa de trocar de contador?",
+   "a": "Quando você não sabe ao certo se está pagando imposto a mais, se tem passivo oculto ou se sua estrutura aguenta o próximo crescimento. Quando a dúvida aparece, o risco já existe."
+  },
+  {
+   "q": "O que é criminologia contábil e por que isso importa para mim?",
+   "a": "É a capacidade de identificar padrões de irregularidade, exposição fiscal e riscos que configuram crime tributário, antes que a Receita Federal os identifique. O que nos diferencia não é só fazer a contabilidade certa. É saber o que pode dar errado antes de acontecer."
+  },
+  {
+   "q": "Em quais cidades vocês atendem?",
+   "a": "Atendemos empresas em todo o Brasil por meio de atendimento digital estruturado, mantendo proximidade e qualidade independente da localização."
+  },
+  {
+   "q": "Qual o prazo para abrir minha empresa com vocês?",
+   "a": "Varia conforme o tipo de atividade e os órgãos envolvidos. Antes de qualquer abertura, analisamos o cenário para garantir que a estrutura escolhida seja a mais adequada, não só a mais rápida."
+  }
+ ]
+}

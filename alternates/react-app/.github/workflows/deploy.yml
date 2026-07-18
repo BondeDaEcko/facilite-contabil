@@ -1,0 +1,14 @@
+name: Deploy para Vercel
+
+on:
+  push:
+    branches:
+      - claude/loving-hopper-h6Z42
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Disparar deploy no Vercel
+        run: |
+          curl -X POST "https://api.vercel.com/v1/integrations/deploy/prj_05rOBQ1cLfnk0UgPXe7OJGdgjplb/W10GJOX7GF"
